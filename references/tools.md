@@ -1,5 +1,7 @@
 # Tool reference — all 55 VEYA MCP tools (52 without Metered Call Guard)
 
+> **Next release:** 23 more tools (wallet permissions, priced tasks, activity receipts, `veya_progress_stats`) are tested on testnet and not on the hosted server yet. They bring the catalog to 75 (78 with Metered Call Guard). See [wallet-permissions.md](wallet-permissions.md).
+
 Generated from the tool registrations in `veya-mcp/src/tools/*.ts`. Names, argument names, types and required flags match the server code.
 
 **Reply shape.** Every tool returns one MCP text item containing JSON. Errors set `isError: true` with `{ "error": "…" }` (or a `refusal` field for `veya_prove` / `veya_seal_decision`). Product API and registry tools wrap the response as `{ "httpStatus": 200, "body": { … } }`. API timeout is 20 s (`veya_api_health`: 8 s).
