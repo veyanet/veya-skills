@@ -100,6 +100,10 @@ Example Mainnet receipt (execution attestation): `0x91550fdd7a60616e3157364d3624
 4. `veya_attest_execution { apiKey, payerPrivateKey, environmentUuidHex, blake3HashHex, mldsaSigHex }` → `txHash`, `from`.
 5. `veya_verify_transaction { txHash }`.
 
+## Wallet permissions and progress numbers (next release)
+
+VEYA is also the trust layer for agents that touch money: wallet permissions paid from the user's own wallet (non-custodial, MetaMask Delegation), priced tasks the user approves, emergency stop, receipts, and public progress numbers (`veya_progress_stats`). These 23 tools are tested on Robinhood Chain Testnet and are **not on the hosted server yet**. Check `tools/list` first. Never ask for a private key. The user's wallet signs every grant, upgrade and revoke. Guide: [references/wallet-permissions.md](references/wallet-permissions.md).
+
 ## Rules
 
 1. Start read-only; write only when the user asks for an on-chain result.
