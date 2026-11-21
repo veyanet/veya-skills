@@ -150,7 +150,8 @@ Ready files: [`assets/mcp.json`](assets/mcp.json) (hosted) and
 | Public registry | 6 | Public | [registry.md](references/registry.md) |
 | On-chain writes | 5 | Key + wallet | [onchain-writes.md](references/onchain-writes.md) |
 | Metered Call Guard (x402 resource calls) | 3 | Key + wallets | [call-guard.md](references/call-guard.md) |
-| **Total** | **55** (52 without Metered Call Guard) | | [tools.md](references/tools.md) |
+| **Total live** | **55** (52 without Metered Call Guard) | | [tools.md](references/tools.md) |
+| Next release: wallet permissions, priced tasks, activity receipts, progress numbers | 23 (75 / 78 total) | Key, wallet signs; `veya_progress_stats` public | [wallet-permissions.md](references/wallet-permissions.md) |
 
 ## Network
 
@@ -201,7 +202,8 @@ veya-skills/
 │   ├── registry.md                 # public agents, certificates, executions
 │   ├── onchain-writes.md           # Veya.sol writes, pre-flight, funding
 │   ├── call-guard.md               # x402 resource calls: discover, call, runs
-│   ├── tools.md                    # all 55 tools: args, types, returns, examples
+│   ├── tools.md                    # all 55 live tools: args, types, returns, examples
+│   ├── wallet-permissions.md       # next release: permissions, tasks, receipts, progress numbers (23 tools)
 │   ├── troubleshooting.md          # every server error message and its fix
 │   └── sdk.md                      # @veyanet/sdk for custom logic
 ├── assets/

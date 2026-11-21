@@ -10,6 +10,7 @@
 
 - [SKILL.md](https://github.com/veyanet/veya-skills/blob/main/SKILL.md): install with `npx skills add veyanet/veya-skills`
 - [Tool reference](https://github.com/veyanet/veya-skills/blob/main/references/tools.md): all 55 tools with arguments and returns
+- [Wallet permissions, tasks and progress numbers](https://github.com/veyanet/veya-skills/blob/main/references/wallet-permissions.md): 23 more tools in the next release, tested on testnet, non-custodial
 - [Setup](https://github.com/veyanet/veya-skills/blob/main/references/setup.md): connect Cursor, Claude Code, Codex and other clients
 - [Troubleshooting](https://github.com/veyanet/veya-skills/blob/main/references/troubleshooting.md): server error messages and fixes
 
