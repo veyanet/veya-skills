@@ -2,7 +2,7 @@
   "name": "veya",
   "displayName": "VEYA",
   "version": "1.3.0",
-  "description": "VEYA skill and hosted MCP server (55 veya_* tools): check, limit, record and prove AI agent actions on Robinhood Chain.",
+  "description": "VEYA skill and hosted MCP server (78 veya_* tools): check, limit, record and prove AI agent actions on Robinhood Chain.",
   "author": { "name": "veyanet", "url": "https://github.com/veyanet" },
   "homepage": "https://veyanet.tech",
   "repository": "https://github.com/veyanet/veya-skills",
