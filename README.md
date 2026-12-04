@@ -7,7 +7,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Agent Skills](https://img.shields.io/badge/Agent%20Skills-SKILL.md-8b5cf6.svg?style=flat-edge)](https://agentskills.io)
 [![MCP Endpoint](https://img.shields.io/badge/MCP-mcp.veyanet.tech-0ea5e9.svg?style=flat-edge)](https://mcp.veyanet.tech/mcp)
-[![Tools](https://img.shields.io/badge/tools-55-22c55e.svg?style=flat-edge)](references/tools.md)
+[![Tools](https://img.shields.io/badge/tools-78-22c55e.svg?style=flat-edge)](references/tools.md)
 [![Network](https://img.shields.io/badge/Robinhood%20Chain-Mainnet-111827.svg?style=flat-edge)](https://robinhoodchain.blockscout.com/address/0x87dC582eEA544A434a5C1e30Ca3d12c1e548a674)
 
 **[Website](https://veyanet.tech)** • **[Docs](https://veyanet.tech/docs)** • **[App](https://app.veyanet.tech)** • **[X](https://x.com/withveya)** • **[MCP server](https://github.com/veyanet/veya-mcp)** • **[SDK](https://github.com/veyanet/veya-sdk)** • **[Tool reference](references/tools.md)**
@@ -34,7 +34,7 @@ provable:
 
 ### Why a skill?
 
-The VEYA MCP server exposes 52 tools, or 55 with the Metered Call Guard on (hosted endpoint). This skill teaches an agent **when** to use each one,
+The VEYA MCP server exposes 75 tools, or 78 with the Metered Call Guard on (hosted endpoint). This skill teaches an agent **when** to use each one,
 **which arguments** it needs, and **how** to chain them into complete workflows: prove, verify,
 attest, route and audit. The result is correct calls on the first try, clear explanations to the
 user, and safe defaults (read-only first, explicit confirmation before wallet writes).
@@ -150,17 +150,16 @@ Ready files: [`assets/mcp.json`](assets/mcp.json) (hosted) and
 | Public registry | 6 | Public | [registry.md](references/registry.md) |
 | On-chain writes | 5 | Key + wallet | [onchain-writes.md](references/onchain-writes.md) |
 | Metered Call Guard (x402 resource calls) | 3 | Key + wallets | [call-guard.md](references/call-guard.md) |
-| **Total live** | **55** (52 without Metered Call Guard) | | [tools.md](references/tools.md) |
-| Next release: wallet permissions, priced tasks, activity receipts, progress numbers | 23 (75 / 78 total) | Key, wallet signs; `veya_progress_stats` public | [wallet-permissions.md](references/wallet-permissions.md) |
+| **Total live** | **78** (75 without Metered Call Guard) | | [tools.md](references/tools.md) |
+| Wallet permissions, priced tasks, activity receipts, progress numbers (in 1.3.0) | 23 (included in the total) | Key, wallet signs; `veya_progress_stats` public | [wallet-permissions.md](references/wallet-permissions.md) |
 
 ## Network
 
-| | Mainnet (default) | Testnet (optional) |
-|---|---|---|
-| RPC | `https://rpc.mainnet.chain.robinhood.com` | `https://rpc.testnet.chain.robinhood.com` |
-| Explorer | https://robinhoodchain.blockscout.com | https://explorer.testnet.chain.robinhood.com |
-| Veya.sol | [`0x87dC582eEA544A434a5C1e30Ca3d12c1e548a674`](https://robinhoodchain.blockscout.com/address/0x87dC582eEA544A434a5C1e30Ca3d12c1e548a674) | [`0x1a1Dc3c55550FCE9F70ef6cDEeF967c0b72a5d84`](https://explorer.testnet.chain.robinhood.com/address/0x1a1Dc3c55550FCE9F70ef6cDEeF967c0b72a5d84) |
-| Faucet | – | https://faucet.testnet.chain.robinhood.com/ |
+| | Mainnet |
+|---|---|
+| RPC | `https://rpc.mainnet.chain.robinhood.com` |
+| Explorer | https://robinhoodchain.blockscout.com |
+| Veya.sol | [`0x87dC582eEA544A434a5C1e30Ca3d12c1e548a674`](https://robinhoodchain.blockscout.com/address/0x87dC582eEA544A434a5C1e30Ca3d12c1e548a674) |
 
 The agent reads the active network from `veya_describe` and uses the matching explorer.
 
@@ -202,8 +201,8 @@ veya-skills/
 │   ├── registry.md                 # public agents, certificates, executions
 │   ├── onchain-writes.md           # Veya.sol writes, pre-flight, funding
 │   ├── call-guard.md               # x402 resource calls: discover, call, runs
-│   ├── tools.md                    # all 55 live tools: args, types, returns, examples
-│   ├── wallet-permissions.md       # next release: permissions, tasks, receipts, progress numbers (23 tools)
+│   ├── tools.md                    # all 78 tools: args, types, returns, examples
+│   ├── wallet-permissions.md       # permissions, tasks, receipts, progress numbers (23 tools)
 │   ├── troubleshooting.md          # every server error message and its fix
 │   └── sdk.md                      # @veyanet/sdk for custom logic
 ├── assets/
