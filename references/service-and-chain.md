@@ -83,7 +83,7 @@ _No arguments._
 
 ### `veya_ping_chain`
 
-Ping Robinhood Chain RPC — block, contract
+Ping Robinhood Chain RPC - block, contract
 
 - **Access:** Public
 - **Returns:** `blockNumber` and `config` {`network`,`rpcUrl`,`contractAddress`,`explorerUrl`,`payerConfigured`,`requestTimeoutMs`,`validators`,`sealedNodeConfigured`}

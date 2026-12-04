@@ -1,14 +1,14 @@
 ---
 name: veya
-description: Operate VEYA, the post-quantum execution and proof layer for AI agents on Robinhood Chain, through the hosted VEYA MCP server (55 veya_* tools with Metered Call Guard on; 52 without). Prove and anchor content as BLAKE3 commitments on Veya.sol, verify transactions and commitments, create ML-DSA-44 identities and signatures, manage environments, agents, tool policy and Kyber-768 secure routing, run 2-of-3 consensus and AES-256-GCM sealed execution, store agent memory, browse the public registry, and send on-chain writes from your own wallet. Use when the user mentions VEYA, veyanet, Veya.sol, Robinhood Chain, on-chain proof or attestation of agent work, BLAKE3 commitments, ML-DSA, Kyber, post-quantum signatures, sealed or protected execution, agent consensus, or any veya_ tool.
+description: Operate VEYA, the post-quantum execution and proof layer for AI agents on Robinhood Chain, through the hosted VEYA MCP server (78 veya_* tools with Metered Call Guard on; 75 without). Prove and anchor content as BLAKE3 commitments on Veya.sol, verify transactions and commitments, create ML-DSA-44 identities and signatures, manage environments, agents, tool policy and Kyber-768 secure routing, run 2-of-3 consensus and AES-256-GCM sealed execution, store agent memory, browse the public registry, and send on-chain writes from your own wallet. Use when the user mentions VEYA, veyanet, Veya.sol, Robinhood Chain, on-chain proof or attestation of agent work, BLAKE3 commitments, ML-DSA, Kyber, post-quantum signatures, sealed or protected execution, agent consensus, or any veya_ tool.
 license: MIT
 compatibility: Requires the VEYA MCP server at https://mcp.veyanet.tech/mcp (Streamable HTTP) and network access. Scoped and write tools need a VEYA product API key.
 metadata:
   author: veyanet
   homepage: https://veyanet.tech
   mcp-url: https://mcp.veyanet.tech/mcp
-  tools: "55"
-  version: "1.2.13"
+  tools: "78"
+  version: "1.3.0"
 ---
 
 # VEYA
@@ -26,7 +26,6 @@ environment → agent (+ allowedTools) → consensus / sealed execution
 | Network | Veya.sol | Explorer |
 |---|---|---|
 | **Mainnet (default)** | `0x87dC582eEA544A434a5C1e30Ca3d12c1e548a674` | robinhoodchain.blockscout.com |
-| Testnet (optional) | `0x1a1Dc3c55550FCE9F70ef6cDEeF967c0b72a5d84` | explorer.testnet.chain.robinhood.com |
 
 ## Before anything
 
@@ -100,9 +99,9 @@ Example Mainnet receipt (execution attestation): `0x91550fdd7a60616e3157364d3624
 4. `veya_attest_execution { apiKey, payerPrivateKey, environmentUuidHex, blake3HashHex, mldsaSigHex }` → `txHash`, `from`.
 5. `veya_verify_transaction { txHash }`.
 
-## Wallet permissions and progress numbers (next release)
+## Wallet permissions and progress numbers
 
-VEYA is also the trust layer for agents that touch money: wallet permissions paid from the user's own wallet (non-custodial, MetaMask Delegation), priced tasks the user approves, emergency stop, receipts, and public progress numbers (`veya_progress_stats`). These 23 tools are tested on Robinhood Chain Testnet and are **not on the hosted server yet**. Check `tools/list` first. Never ask for a private key. The user's wallet signs every grant, upgrade and revoke. Guide: [references/wallet-permissions.md](references/wallet-permissions.md).
+VEYA is also the trust layer for agents that touch money: wallet permissions paid from the user's own wallet (non-custodial, MetaMask Delegation), priced tasks the user approves, emergency stop, receipts, and public progress numbers (`veya_progress_stats`). These 23 tools ship in 1.3.0. If a permission call answers `DELEGATE_NOT_CONFIGURED`, wallet permissions are not switched on for that server yet: say so and stop. Never ask for a private key. The user's wallet signs every grant, upgrade and revoke. Guide: [references/wallet-permissions.md](references/wallet-permissions.md).
 
 ## Rules
 

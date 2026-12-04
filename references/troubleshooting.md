@@ -47,7 +47,7 @@ Every message below is returned by the server code. Match the text, then apply t
 | `decision must be a JSON object.` | `veya_seal_decision.decision` must parse to an object, e.g. `"{\"action\":\"approve\"}"` |
 | `Expected even-length hex string` | Hex has an odd number of characters |
 | `Expected <n> bytes, got <m>` | UUIDs are 16 bytes (32 hex), digests 32 bytes (64 hex) |
-| `refusal: "transaction did not target Veya.sol — not a VEYA proof"` | The tx went to another contract; ask for the right hash |
+| `refusal: "transaction did not target Veya.sol - not a VEYA proof"` | The tx went to another contract; ask for the right hash |
 
 ## Fleet and network
 

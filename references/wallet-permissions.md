@@ -1,13 +1,13 @@
-# Wallet permissions, tasks, activity and progress numbers (next release)
+# Wallet permissions, tasks, activity and progress numbers
 
-> **Status (10 Nov 2026):** these 23 tools are in the VEYA MCP source and were tested end to end on **Robinhood Chain Testnet (46630)**. The hosted server at `mcp.veyanet.tech` runs 1.2.13 and does **not** list them yet. Check `tools/list` before you call one. If it is missing, say so plainly and do not improvise with other tools.
+> **Status (1.3.0):** these 23 tools ship in `@veyanet/mcp` 1.3.0 and on `mcp.veyanet.tech`. Wallet permissions turn on when the API has its production spending key; until then permission calls answer `DELEGATE_NOT_CONFIGURED` and nothing can be spent. If a tool is missing from `tools/list`, say so plainly and do not improvise with other tools.
 
 VEYA is the trust layer for AI agents that touch money: **allow** the payees and apps the user chose, **limit** by cap, end date and number of uses, **block** everything else, and **prove** each step with a receipt.
 
 ## Custody rules (never break these)
 
 - VEYA is **non-custodial**. Funds stay in the user's wallet. No tool here accepts a private key, and you must never ask for one.
-- Any step that grants, upgrades or revokes is **signed or sent by the user's own wallet**. The tool returns typed data or a transaction for the wallet. You relay it and wait.
+- Any step that grants, upgrades or revokes is **signed or sent by the user's own wallet**. The tool returns a permission request for the wallet (`wallet_requestExecutionPermissions`) or a transaction to send. You relay it and wait.
 - **Pause is not revoke.** Pause is a VEYA-side switch. Only `disableDelegation`, sent from the user's wallet and confirmed, removes a permission on chain.
 - The deposit ledger is dev/test only. Never present it as how production pays.
 
@@ -30,7 +30,7 @@ VEYA is the trust layer for AI agents that touch money: **allow** the payees and
 - `recorded_by_veya` is VEYA's database, not chain proof.
 - Dev/test rows are left out and counted under `notCounted`.
 
-Until the next API deploy, `/v1/stats` is not on `api.veyanet.tech` (it returns 401). Use `veya_public_stats` (`/public/stats`) and say which one you used.
+`/v1/stats` is public on `api.veyanet.tech` from 1.3.0. If an older server answers 401, use `veya_public_stats` (`/public/stats`) and say which one you used.
 
 ## Tools
 
