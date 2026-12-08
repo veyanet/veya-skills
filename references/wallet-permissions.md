@@ -1,6 +1,6 @@
 # Wallet permissions, tasks, activity and progress numbers
 
-> **Status (1.3.0):** these 23 tools ship in `@veyanet/mcp` 1.3.0 and on `mcp.veyanet.tech`. Wallet permissions turn on when the API has its production spending key; until then permission calls answer `DELEGATE_NOT_CONFIGURED` and nothing can be spent. If a tool is missing from `tools/list`, say so plainly and do not improvise with other tools.
+> **Status:** these 23 tools ship in `@veyanet/mcp` (since 1.3.0) and on `mcp.veyanet.tech`. Wallet permissions are on for Robinhood Chain mainnet (since 8 Dec 2026): an agent can spend from the user's own wallet under a permission the user grants, with a cap per day or week, allowed payees, an end date and a maximum number of uses. The user can pause, resume or revoke it. A server without a spending key answers `DELEGATE_NOT_CONFIGURED` and nothing can be spent. If a tool is missing from `tools/list`, say so plainly and do not improvise with other tools.
 
 VEYA is the trust layer for AI agents that touch money: **allow** the payees and apps the user chose, **limit** by cap, end date and number of uses, **block** everything else, and **prove** each step with a receipt.
 

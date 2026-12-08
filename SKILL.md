@@ -101,7 +101,7 @@ Example Mainnet receipt (execution attestation): `0x91550fdd7a60616e3157364d3624
 
 ## Wallet permissions and progress numbers
 
-VEYA is also the trust layer for agents that touch money: wallet permissions paid from the user's own wallet (non-custodial, MetaMask Delegation), priced tasks the user approves, emergency stop, receipts, and public progress numbers (`veya_progress_stats`). These 23 tools ship in 1.3.0. If a permission call answers `DELEGATE_NOT_CONFIGURED`, wallet permissions are not switched on for that server yet: say so and stop. Never ask for a private key. The user's wallet signs every grant, upgrade and revoke. Guide: [references/wallet-permissions.md](references/wallet-permissions.md).
+VEYA is also the trust layer for agents that touch money: wallet permissions paid from the user's own wallet (non-custodial, MetaMask Delegation), priced tasks the user approves, emergency stop, receipts, and public progress numbers (`veya_progress_stats`). These 23 tools ship in 1.3.0. Wallet permissions are on for Robinhood Chain mainnet (since 8 Dec 2026). If a permission call answers `DELEGATE_NOT_CONFIGURED`, that server has no spending key set: say so and stop. Never ask for a private key. The user's wallet signs every grant, upgrade and revoke. Guide: [references/wallet-permissions.md](references/wallet-permissions.md).
 
 ## Rules
 

@@ -1,6 +1,6 @@
 # Tool reference - all 78 VEYA MCP tools (75 without Metered Call Guard)
 
-> **In 1.3.0:** this file lists all 78 tools, including the 23 wallet-permission, priced-task, activity-receipt and `veya_progress_stats` tools. Workflow guide for those: [wallet-permissions.md](wallet-permissions.md). Wallet permissions answer `DELEGATE_NOT_CONFIGURED` until the server has its production spending key; say so plainly if you see it.
+> **In 1.3.0:** this file lists all 78 tools, including the 23 wallet-permission, priced-task, activity-receipt and `veya_progress_stats` tools. Workflow guide for those: [wallet-permissions.md](wallet-permissions.md). Wallet permissions are on for Robinhood Chain mainnet (since 8 Dec 2026). A server without a spending key answers `DELEGATE_NOT_CONFIGURED`; say so plainly if you see it.
 
 Generated from the tool registrations in `veya-mcp/src/tools/*.ts`. Names, argument names, types and required flags match the server code.
 
@@ -1140,7 +1140,7 @@ Read your VEYA runs. Private to the account of the apiKey you pass; another key 
 
 ## Wallet permissions, priced tasks, activity and progress stats
 
-Workflow guide: [wallet-permissions.md](wallet-permissions.md). None of these tools accepts a private key: grants, approvals, upgrades and revokes return what the user's own wallet must sign or send. Guest sessions get `403 GUEST_READ_ONLY` on every write. Until the server has its production spending key, spend calls answer `DELEGATE_NOT_CONFIGURED`; say so plainly.
+Workflow guide: [wallet-permissions.md](wallet-permissions.md). None of these tools accepts a private key: grants, approvals, upgrades and revokes return what the user's own wallet must sign or send. Guest sessions get `403 GUEST_READ_ONLY` on every write. Wallet permissions are on for Robinhood Chain mainnet (since 8 Dec 2026). On a server without a spending key, spend calls answer `DELEGATE_NOT_CONFIGURED`; say so plainly.
 
 ### `veya_progress_stats`
 
@@ -1164,7 +1164,7 @@ Wallet permissions on this server: network (Robinhood Chain or its testnet), Met
 
 - **Access:** API key or wallet session
 - **Use when:** First, to see whether permissions are on and which contracts they use.
-- **Returns:** `{ httpStatus, body }` with the network, the Delegation Framework contract addresses, Veya's spending key address and `enabled`. When the production spending key is not set, `enabled` is false and spend calls answer `DELEGATE_NOT_CONFIGURED`.
+- **Returns:** `{ httpStatus, body }` with the network, the Delegation Framework contract addresses and Veya's spending key (`delegate.address`, `delegate.configured`). When the server has no spending key, `delegate.configured` is false and spend calls answer `DELEGATE_NOT_CONFIGURED`.
 
 | Arg | Type | Required | Notes |
 |---|---|---|---|
